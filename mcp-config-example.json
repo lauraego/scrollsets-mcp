@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "scrollsets": {
+      "url": "https://sets.scrolltechlabs.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_SCROLLSETS_API_KEY"
+      }
+    }
+  }
+}
