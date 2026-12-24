@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.scrolltechlabs/scrollsets",
+  "title": "ScrollSets Sovereign B2B Data & MCP",
+  "description": "Verified B2B personal emails, direct mobiles, bounce shield & plain-English list builder MCP.",
+  "version": "4.0.0",
+  "websiteUrl": "https://sets.scrolltechlabs.com",
+  "repository": {
+    "url": "https://github.com/lauraego/scrollsets-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sets.scrolltechlabs.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer YOUR_SCROLLSETS_API_KEY (50 free credits, no card required at https://sets.scrolltechlabs.com/#trial)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
