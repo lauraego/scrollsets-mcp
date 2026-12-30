@@ -62,3 +62,5 @@ ScrollSets is built for lawful US B2B research and outbound workflows. Buyers ar
 - **Bilingual US Tax & Compliance Deterministic RLVR Benchmark:** https://github.com/lauraego/bilingual-us-tax-rlvr-benchmark
 - **ScrollBrandDeals (High-Conviction Creator Sponsorships):** https://scrollbranddeals.com/
 - **Viral Growth Media:** https://viralgrowthmedia.io/
+- **Vault Mergers (Private Off-Market M&A Origination Desk):** https://vaultmergers.com/
+- **Viral Growth Media (Tampa, FL & Nationwide):** https://viralgrowthmedia.io/tampa-ai-automation-marketing-agency/
